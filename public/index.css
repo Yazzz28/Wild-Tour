@@ -27,16 +27,7 @@ body {
     gap: 7rem;
 }
 
-.boutons button {
-    font-size: 3rem;
-    font-family: 'Playfair Display', serif;
-    background: #002533;
-    border: 0px;
-    border-radius: 5px;
-    padding: 0%;
-}
-
-.boutons button a {
+.boutons .bouton {
     color: #f7efe7;
     text-decoration: none;
     text-shadow: 1px 2px #f2621f;
@@ -45,10 +36,38 @@ body {
     border: 0%;
 }
 
-.boutons button a:hover {
+.boutons .bouton:hover {
     background: #f7efe7;
     color:#002533;
     transition: .5s;
     box-shadow: 4px 4px #f2621f;
 }
 
+/* Boutons de l'accueil : liens stylés (plus de <a> dans <button>) */
+.boutons .bouton {
+    display: inline-block;
+    font-size: 3rem;
+    font-family: 'Playfair Display', serif;
+    background: #002533;
+}
+
+/* Mobile : titre et boutons tenaient sur 511px pour un écran de 390px */
+@media (max-width: 768px) {
+    .title {
+        font-size: clamp(2.5rem, 14vw, 5.5rem);
+        margin-left: 1.5rem;
+        margin-top: 35%;
+    }
+
+    .boutons {
+        flex-direction: column;
+        align-items: center;
+        padding: 3rem 1rem;
+        gap: 1.5rem;
+    }
+
+    .boutons .bouton {
+        font-size: 2rem;
+        padding: 0.25rem 2rem;
+    }
+}

@@ -895,8 +895,10 @@ border-radius: 0px 0px 30px 30px;
     flex-wrap: wrap;
     justify-content: center; 
   }
-  .img1stephm .img2stephm .img3stephm .img4stephm{
-    width: auto;
+  .img1stephm, .img2stephm, .img3stephm, .img4stephm {
+    width: 100%;
+    padding: 0;
+    aspect-ratio: 16 / 10;
   }
   .cards-stephm{
     padding: 0.5rem;
@@ -1381,3 +1383,57 @@ footer .footer-central div p {
 }
 
 /*fin du footer*/
+
+/* Correctifs d'affichage : débordements horizontaux sur mobile */
+.title-top {
+  font-size: clamp(3rem, 11vw, 8rem);
+  max-width: 90vw;
+  overflow-wrap: break-word;
+}
+
+.button-lire-plus {
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* La colonne de la grille prenait la largeur du contenu le plus long (URL) */
+.pagestephV {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.pagestephV > section {
+  overflow-wrap: anywhere;
+}
+
+@media screen and (max-width: 768px) {
+  .pagestephV > section {
+    margin: 2rem 1rem;
+    padding: 1.5rem 1.5rem 10rem;
+    font-size: 1.1rem;
+  }
+
+  .pagestephV > section:not(.articl1stephV) {
+    padding-bottom: 1.5rem;
+  }
+
+  .pagestephV > section h2 {
+    font-size: 1.8rem;
+  }
+}
+
+/* Cartes : liens « Lire plus » alignés en bas de chaque carte, zone de clic suffisante */
+.card__body {
+  flex: 1;
+}
+
+.card__button {
+  margin-top: auto;
+  display: inline-block;
+  padding: 0.5rem 0;
+}
+
+.button-lire-plus {
+  padding-top: 0.4rem;
+  padding-bottom: 0.4rem;
+}
