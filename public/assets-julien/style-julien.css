@@ -796,3 +796,10 @@ footer {
   }
   
   /*fin du footer*/
+
+/* Correctif mobile : titre de page plus large que l'écran */
+.title-top {
+  font-size: clamp(3rem, 11vw, 8rem);
+  max-width: 90vw;
+  overflow-wrap: break-word;
+}
