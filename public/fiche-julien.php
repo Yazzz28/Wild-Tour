@@ -27,7 +27,7 @@
 						<a href="contact.php">Contact</a>
 					</li>
 					<li class="listeN">
-						<a href="#">Découverte</a>
+						<a href="decouvertes.php">Découverte</a>
 						<span>&#9660;</span>
 						<ul class="sousMenu">
 							<li class="sousListe">
